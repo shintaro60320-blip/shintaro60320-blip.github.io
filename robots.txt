@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shintaro60320-blip.github.io/sitemap.xml
+Sitemap: https://shintaro60320-blip.github.io/keihi-shiwake/sitemap.xml
+Sitemap: https://shintaro60320-blip.github.io/gessha-check/sitemap.xml
+Sitemap: https://shintaro60320-blip.github.io/kakaku-kaitei/sitemap.xml
+Sitemap: https://shintaro60320-blip.github.io/gbp-saishinsa-check/sitemap.xml
