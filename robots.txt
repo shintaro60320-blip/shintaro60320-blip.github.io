@@ -7,3 +7,4 @@ Sitemap: https://shintaro60320-blip.github.io/gessha-check/sitemap.xml
 Sitemap: https://shintaro60320-blip.github.io/kakaku-kaitei/sitemap.xml
 Sitemap: https://shintaro60320-blip.github.io/gbp-saishinsa-check/sitemap.xml
 Sitemap: https://shintaro60320-blip.github.io/tansakusha-card/sitemap.xml
+Sitemap: https://shintaro60320-blip.github.io/kigen-2027/sitemap.xml
